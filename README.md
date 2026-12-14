@@ -85,10 +85,12 @@ Input -> <0.5d, ~0 cost/upkeep, safe dry-run/copy/sandbox? --yes--> Pre-Audit Br
 
 ## Quick Install
 
-Copy the **entire `skills/yama` directory** (preserving `SKILL.md` and `references/`) into your coding agent's skill folder:
+Clone this repository (or use the built-in copy bundled in [Karsa](https://github.com/Aydrz/karsa)) and copy the **entire `skills/yama` directory** (preserving `SKILL.md` and `references/`) into your coding agent's skill folder:
 
 **Antigravity / Gemini Global Skills (Windows PowerShell):**
 ```powershell
+git clone https://github.com/Aydrz/yama.git
+cd yama
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.gemini\config\skills" | Out-Null
 Copy-Item "skills\yama" "$env:USERPROFILE\.gemini\config\skills\yama" -Recurse -Force
 ```
