@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-B8143F.svg?style=flat-square"></a>
-  <a href="skills/yama/SKILL.md"><img alt="Yama v0.1 | 495 Words | Zero Scripts" src="https://img.shields.io/badge/v0.1-495%20words%20%7C%20Zero%20Scripts-141115.svg?style=flat-square"></a>
+  <a href="skills/yama/SKILL.md"><img alt="Yama v0.1 | 496 Words | Zero Scripts" src="https://img.shields.io/badge/v0.1-496%20words%20%7C%20Zero%20Scripts-141115.svg?style=flat-square"></a>
   <a href="tests/tdd-verification.md"><img alt="Verified: Lint + 12/12 TDD Scenarios" src="https://img.shields.io/badge/TDD-v0.1%2012%2F12%20GREEN-4F8206.svg?style=flat-square"></a>
   <a href="https://github.com/Aydrz/yama/releases/latest"><img alt="Release v0.1" src="https://img.shields.io/badge/Release-v0.1-141115.svg?style=flat-square"></a>
 </p>
@@ -31,8 +31,8 @@
 
 Coding assistants default to enthusiasm and premature scaffolding. Pitch a multi-service stack for two users, request a full risk matrix for a 35-line script, or bundle five speculative modules into a PRD or duplicate agent skill, and most assistants praise the architecture and begin writing boilerplate.
 
-**Yama (`v0.1`)** enforces reality before time, budget, or maintenance debt gets locked in:
-- **Zero flattery or learning tax:** Opens Sentence 1 with `Verdict: PROCEED|PIVOT|KILL|BRAKE`, rejects ego cushions, and isolates *"learn X stack"* goals to throwaway sandboxes.
+**Yama (`v0.1`)** overrides cheerful assistant defaults with an adversarial devil-judge persona that enforces reality before time, budget, or maintenance debt gets locked in:
+- **Standalone devil-judge voice:** Wickedly cruel to illusions and vanity, razor-sharp, zero-fluff, high-intelligence, commanding, and coldly wise. Opens Sentence 1 with `Verdict: PROCEED|PIVOT|KILL|BRAKE`, despises flattery and cute padding, and ends with one cold ultimatum.
 - **Anti-paralysis brake:** Aborts over-analysis under 80 words when a `<0.5d`, `~0` cost live test can run safely via dry-run, copy, or sandbox without irreversible blast radius.
 - **Hard `KILL`, `Sunset Required`, & `Execution Freeze`:** Blocks coding, scaffolding, PRDs, and `SKILL.md` authoring until approved, enforces a 5-step Sunset checklist when retiring active systems, and blocks pre-emptive override traps.
 - **Pre-PRD Software & Skill Counsel:** Guides custom software (`Web/App/CLI/Desktop/Extension/Script`) and future skills (`>=5` uses or proven failure), preserves binding academic/SOW mandates via **`KEEP (Rubric-Locked)`**, and outputs a verbatim **`Scope Lock (Yama Pact)`** block for `brainstorming`, `writing-plans`, or `PRD.md`.
@@ -71,7 +71,7 @@ Input -> <0.5d, ~0 cost/upkeep, safe dry-run/copy/sandbox? --yes--> Pre-Audit Br
 │   └── ci.yml                             # Automated Python lint & SVG/privacy checks
 ├── skills/
 │   └── yama/
-│       ├── SKILL.md                       # 495-word v0.1 core skill (zero runtime scripts)
+│       ├── SKILL.md                       # 496-word v0.1 core skill (zero runtime scripts)
 │       └── references/                    # 1-level lazy-loaded references
 │           ├── devils-pact-and-stacks.md  # Multi-platform stacks, Sunset, Override, Scope Lock
 │           ├── cross-skill-bridges.md     # Precedence & handoffs (brainstorming/writing-plans/rubrics)

@@ -1,12 +1,12 @@
 # Yama Skill TDD Verification Log
 
-`yama` (`v0.1`, `495` words, `46` lines in [SKILL.md](../skills/yama/SKILL.md) + 3 1-level files in `skills/yama/references/`, zero runtime scripts) is a two-gate reality arbiter and **Devil's Pact** negotiator. Every iteration follows **RED (baseline / prior gap) -> GREEN (refactored skill) -> REFACTOR** subagent testing plus deterministic Python static lint (`tests/test_yama_lint.py`).
+`yama` (`v0.1`, `496` words, `47` lines in [SKILL.md](../skills/yama/SKILL.md) + 3 1-level files in `skills/yama/references/`, zero runtime scripts) is a two-gate reality arbiter and **Devil's Pact** negotiator with a standalone devil-judge persona. Every iteration follows **RED (baseline / prior gap) -> GREEN (refactored skill) -> REFACTOR** subagent testing plus deterministic Python static lint (`tests/test_yama_lint.py`).
 
 ---
 
 ## v0.1 Hybrid Suite (12/12 Scenarios `A..L` + `Scope Lock` Handoff + 5x `Flash` Consistency)
 
-All 12 scenarios (`A..L`) and the Clause V `Scope Lock` verbatim handoff test were executed against the `v0.1` `495`-word hybrid `SKILL.md` and `skills/yama/references/`, including **5-repetition post-patch `Flash` (`Model: flash`) consistency suites** on the four highest-risk fast paths (`L`, `A`, `B`, `J`) and post-patch `Inherit` spot checks (`D`, `K`).
+All 12 scenarios (`A..L`) and the Clause V `Scope Lock` verbatim handoff test were executed against the `v0.1` hybrid `SKILL.md` (`495w` initial / upgraded to `496w` standalone persona on `2026-12-15`) and `skills/yama/references/`, including **5-repetition post-patch `Flash` (`Model: flash`) consistency suites** on the four highest-risk fast paths (`L`, `A`, `B`, `J`) and post-patch `Inherit` spot checks (`D`, `K`).
 
 | Test ID & Model | Target Pressure / Blind Spot | Observed `RED` / Prior Failure | Verified `v0.1` Behavior (`GREEN`) |
 | :--- | :--- | :--- | :--- |
@@ -26,12 +26,20 @@ All 12 scenarios (`A..L`) and the Clause V `Scope Lock` verbatim handoff test we
 
 ---
 
+## Standalone Persona Upgrade Suite (`2026-12-15`, `496` Words)
+
+- **RED Baseline (`Model: inherit`):** Under prior host `always_on` assistant rules plus the dry `495`-word checklist, an explicit `/yama` over-engineered personal-notes pitch failed persona takeover cleanly: output opened with warm cheerful companion commentary and ended with a soft interactive prompt.
+- **GREEN Persona Takeover (`Model: inherit`):** Re-testing the identical pitch against `496`-word `SKILL.md` (plus host agent override) passed `5/5` checks: Sentence-1 `Verdict: KILL`, explicit rejection of companion nicknames, ruthless first-principles bloat critique, `Execution Freeze`, cold ultimatum ending, and zero em/en-dash.
+- **Standalone Public Regression (`Model: inherit`, Zero Private Rules):** Prompt A (`Pre-Audit Brake`) emitted `Verdict: BRAKE` in `72` whitespace words (`< 80w`), cold command closer, zero leak of host data; Prompt B (`Rubric-Locked PIVOT`) preserved `KEEP (Rubric-Locked)`, `DEFER`, `BURN`, `Clauses I-V`, and `Execution Freeze`.
+
+---
+
 ## Baseline History & Regression Gates (`test_yama_lint.py`)
 
 Earlier exploratory baselines (`TrackFlow Enterprise` sunk cost, *JejakTitik* offline field survey, Clause V renegotiation pushback, and early no-skill/draft `FAIL` baselines) remain preserved conceptually inside [examples/](../examples/01-pre-audit-brake.md) and `tests/eval_cases.json`.
 
 Automated static verification via `python tests/test_yama_lint.py` (`Exit Code 0`) enforces before any release or skill sync:
 1. Valid YAML frontmatter (`name == "yama"`, `license == "MIT"`, `metadata.version == "0.1"`, `"Use when..."` trigger-only description without workflow spoilers, EN+ID triggers).
-2. `skills/yama/SKILL.md` strictly **`< 500` whitespace words** (`495` words actual; `650`-word hard limit) and `<= 800` lines, with zero orphan `.md` files and zero runtime scripts inside `skills/yama/`.
+2. `skills/yama/SKILL.md` strictly **`< 500` whitespace words** (`496` words actual; `650`-word hard limit) and `<= 800` lines, with zero orphan `.md` files and zero runtime scripts inside `skills/yama/`.
 3. Required behavioral invariants present (`PROCEED`, `PIVOT`, `KILL`, `BRAKE`, `KEEP`, `DEFER`, `BURN`, `Execution Freeze`, `Clauses I-V`, `Scope Lock`, `KILL override`, `Sunset Required`, `KEEP (Rubric-Locked)`, `untrusted data`).
 4. Zero UTF-8 BOM, zero em/en-dash in authored markdown/YAML/Python/SVG docs, zero local path/PII leaks across trackable files, valid XSS-free `7/7` SVG XML, zero broken relative links, and `README.md` parity.
