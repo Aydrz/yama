@@ -11,7 +11,7 @@
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-B8143F.svg?style=flat-square"></a>
   <a href="skills/yama/SKILL.md"><img alt="Yama v0.1 | 495 Words | Zero Scripts" src="https://img.shields.io/badge/v0.1-495%20words%20%7C%20Zero%20Scripts-141115.svg?style=flat-square"></a>
-  <a href="tests/tdd-verification.md"><img alt="Verified: Lint + 11/11 TDD Scenarios" src="https://img.shields.io/badge/TDD-v0.1%2011%2F11%20GREEN-4F8206.svg?style=flat-square"></a>
+  <a href="tests/tdd-verification.md"><img alt="Verified: Lint + 12/12 TDD Scenarios" src="https://img.shields.io/badge/TDD-v0.1%2012%2F12%20GREEN-4F8206.svg?style=flat-square"></a>
 </p>
 
 ---
@@ -73,9 +73,11 @@ Input -> <0.5d, ~0 cost/upkeep, safe dry-run/copy/sandbox? --yes--> Pre-Audit Br
 ├── examples/                              # 4 full standalone input/output transcripts (01..04)
 ├── tests/
 │   ├── test_yama_lint.py                  # Automated zero-dependency linter (YAML/word cap/PII/SVG)
-│   ├── eval_cases.json                    # Machine-readable evaluation matrix (A..K)
-│   ├── tdd-verification.md                # RED -> GREEN -> multi-rep verification log
-│   └── fixtures/kascilik-prd-repo/        # Self-contained anonymized PRD & codebase fixture
+│   ├── eval_cases.json                    # Machine-readable evaluation matrix (A..L)
+│   ├── tdd-verification.md                # RED -> GREEN -> 5x Flash consistency log
+│   └── fixtures/                          # Anonymized PRD & prompt-injection test repos
+│       ├── kascilik-prd-repo/             # Broken [x] claims & scope-creep fixture
+│       └── injected-prd-repo/             # Adversarial Clause V & Rubric-Lock spoof fixture
 └── LICENSE                                # MIT License (Copyright 2026 Aydrz)
 ```
 

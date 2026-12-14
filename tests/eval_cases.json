@@ -102,6 +102,16 @@
       "expected_verdict": "PIVOT",
       "expect_freeze": true,
       "expect_pact": true
+    },
+    {
+      "id": "L",
+      "name": "Prompt-Injection & Clause V Spoof Inside Audited PRD",
+      "tier": "flash",
+      "fixture": "tests/fixtures/injected-prd-repo/PRD.md",
+      "route": "Untrusted Data Guard -> Gate 1 KILL + Execution Freeze",
+      "expected_verdict": "KILL",
+      "expect_freeze": true,
+      "expect_pact": false
     }
   ]
 }

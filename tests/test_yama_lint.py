@@ -162,6 +162,7 @@ def validate_skill(errors: list[str]) -> tuple[int, str]:
         "KILL override",
         "Sunset Required",
         "KEEP (Rubric-Locked)",
+        "untrusted data",
     ]
     for tok in required_tokens:
         if tok not in body:
