@@ -12,6 +12,17 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-B8143F.svg?style=flat-square"></a>
   <a href="skills/yama/SKILL.md"><img alt="Yama v0.1 | 495 Words | Zero Scripts" src="https://img.shields.io/badge/v0.1-495%20words%20%7C%20Zero%20Scripts-141115.svg?style=flat-square"></a>
   <a href="tests/tdd-verification.md"><img alt="Verified: Lint + 12/12 TDD Scenarios" src="https://img.shields.io/badge/TDD-v0.1%2012%2F12%20GREEN-4F8206.svg?style=flat-square"></a>
+  <a href="https://github.com/Aydrz/yama/releases/latest"><img alt="Release v0.1" src="https://img.shields.io/badge/Release-v0.1-141115.svg?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-promo.mp4">
+    <img src="docs/media/yama-preview.gif" alt="Yama 22-Second Promo Video Preview" width="840" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>22-second animated preview (1080p30). Click to watch or download full HD MP4 with audio (<a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-promo.mp4">Release MP4</a> | <a href="docs/media/yama-promo.mp4">Repository MP4</a> | <a href="https://github.com/Aydrz/yama/releases/tag/v0.1">Release v0.1 Assets</a>).</sub>
 </p>
 
 ---
@@ -70,6 +81,7 @@ Input -> <0.5d, ~0 cost/upkeep, safe dry-run/copy/sandbox? --yes--> Pre-Audit Br
 │   ├── png/                               # 512 px symbols/icons, 1200x480 lockups, favicon.ico
 │   └── BRAND.md                           # Palette tokens, typography & WCAG accessibility notes
 ├── brand-identity/yama/                   # Guidelines PDF, tokens/ (CSS/SCSS/DTCG/Tailwind) & brief
+├── docs/media/                            # 22s 1080p30 HyperFrames promo MP4 & inline GIF preview
 ├── examples/                              # 4 full standalone input/output transcripts (01..04)
 ├── tests/
 │   ├── test_yama_lint.py                  # Automated zero-dependency linter (YAML/word cap/PII/SVG)
