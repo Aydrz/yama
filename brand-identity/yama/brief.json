@@ -1,0 +1,46 @@
+{
+  "schema": "brand-identity/brief@1",
+  "brand": "Yama",
+  "tagline": "Two-gate reality audit. Cut bloat before you build.",
+  "site": null,
+  "languages": [
+    "en",
+    "id"
+  ],
+  "doc_lang": "en",
+  "numbers": true,
+  "components": {
+    "logo": "new",
+    "type": "new",
+    "palette": "new"
+  },
+  "sources": {},
+  "sets": 3,
+  "sector": "Developer Decision & Scope Audit Skill",
+  "audience": "Solo developers, builders, and tech leads deciding whether a plan is worth shipping or needs a ruthless cut before sunk cost sets in",
+  "attributes": [
+    "decisive",
+    "austere",
+    "grounded"
+  ],
+  "competitors": [
+    "Rubber Ducking",
+    "Generic ChatGPT Praise",
+    "Enterprise PRD Templates",
+    "FreeBSD Daemon"
+  ],
+  "axes": [],
+  "copy": {
+    "sentence": {
+      "en": "Gate 1: KILL. Stop building 4 microservices for 3 users; ship a 45-line tracker today.",
+      "id": "Gerbang 1: KILL. Hentikan 4 microservice untuk 3 pengguna; uji versi 45 baris hari ini."
+    },
+    "nav": [
+      "Audit",
+      "Gate 1",
+      "Gate 2",
+      "Verdicts"
+    ],
+    "cta": "Run Gate 1"
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Yama Horned Gate Symbol (White Reversed)</title>
+  <path id="horn-gate-left" fill="#F4F2F5" d="M32 24 H48 L112 88 V232 H88 L32 176 Z"/>
+  <path id="horn-gate-right" fill="#F4F2F5" d="M224 24 H208 L144 88 V232 H168 L224 176 Z"/>
+  <polygon id="verdict-crest" fill="#F4F2F5" points="128,24 150,46 128,68 106,46"/>
+</svg>

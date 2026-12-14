@@ -1,0 +1,266 @@
+{
+  "schema": "brand-identity/sets@1",
+  "sets": [
+    {
+      "identity": {
+        "set": {
+          "id": "A",
+          "name": "Horned Gate",
+          "recommended": true,
+          "mechanism": "Twin horned obsidian monoliths frame a Y-shaped threshold void and ruby verdict diamond across sharp grotesque cuts and dark-ruby severity.",
+          "expression_move": "Architectural horn-crowned monoliths pierced by a deep ruby brow diamond instead of cartoon devil clichés.",
+          "differs_by": "Leaves friendly red devil orbs and soft rounded SaaS logos behind with stark angular obsidian-and-ruby architectural permanence."
+        },
+        "axes": {
+          "warm_cool": 2,
+          "classic_contemporary": 2,
+          "playful_serious": 2,
+          "friend_authority": 2
+        },
+        "type": {
+          "pairing_mode": "single-family",
+          "display": {
+            "family": "Schibsted Grotesk",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [700, 800],
+            "location": {"wght": 800}
+          },
+          "text": {
+            "family": "Schibsted Grotesk",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [400, 500],
+            "location": {"wght": 400}
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "Two faceted horned gate pillars framing a hidden vertical threshold and ruby verdict gem.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "YAMA",
+            "case": "upper",
+            "tracking": 45
+          },
+          "colors": {
+            "horn-gate-left": "primary",
+            "horn-gate-right": "primary",
+            "verdict-crest": "accent"
+          },
+          "tags": ["abstract-geometric", "negative-space"],
+          "defect": null,
+          "lockup": {"symbol_scale": 1.35},
+          "misuse": [
+            {"do": "stretch"},
+            {"do": "rotate"},
+            {"do": "recolour"},
+            {"do": "effects"},
+            {"svg": "logo/misuse-1.svg", "label": "Do not bridge the central Y gate gap"},
+            {"svg": "logo/misuse-2.svg", "label": "Do not omit the ruby brow diamond"}
+          ]
+        },
+        "palette_build": {
+          "strategy": "mono",
+          "light_bg": "#F6F5F7",
+          "dark_bg": "#0F0D11",
+          "neutral_chroma": 0.005
+        },
+        "card": {"ground": "light"},
+        "defaults_used": [
+          {
+            "id": "logo-negative-space",
+            "why": "The open central corridor between the two horned bastions reads simultaneously as Gate 1 / Gate 2 and a structural Y."
+          }
+        ],
+        "rationale": [
+          {"claim": "Schibsted Grotesk provides Nordic newspaper contrast and tnum without Inter/Space Grotesk stereotypes.", "evidence": "measured"},
+          {"claim": "Deep Crimson Ruby (#B8143F, hue ~355 deg) separates Yama clearly from orange-vermilion siblings (ForDoc/MalingWarna).", "evidence": "measured"}
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Horned Gate",
+        "direction": "Obsidian carbon bastions pierced by deep devil ruby on neutral stone.",
+        "brand": [
+          {"id": "brand-1", "hex": "#141115"},
+          {"id": "brand-2", "hex": "#B8143F"}
+        ],
+        "modes": {
+          "dark": {
+            "primary": "#F4F2F5",
+            "onPrimary": "#100F11"
+          }
+        }
+      },
+      "symbol_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path id=\"horn-gate-left\" data-color=\"primary\" d=\"M12 10 H19 L44 35 V90 H34 L12 68 Z\"/><path id=\"horn-gate-right\" data-color=\"primary\" d=\"M88 10 H81 L56 35 V90 H66 L88 68 Z\"/><polygon id=\"verdict-crest\" data-color=\"accent\" points=\"50,10 59,19 50,28 41,19\"/></svg>",
+      "symbol_small_svg": null,
+      "app_icon_svg": null,
+      "misuse_svgs": {
+        "misuse-1": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path id=\"merged-gate\" data-color=\"primary\" d=\"M12 10 H19 L50 41 L81 10 H88 V68 L66 90 H34 L12 68 Z\"/><path id=\"verdict-crest\" data-color=\"accent\" d=\"M50 10 L59 19 L50 28 L41 19 Z\"/></svg>",
+        "misuse-2": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path id=\"horn-gate-left\" data-color=\"primary\" d=\"M12 10 H19 L44 35 V90 H34 L12 68 Z\"/><path id=\"horn-gate-right\" data-color=\"primary\" d=\"M88 10 H81 L56 35 V90 H66 L88 68 Z\"/></svg>"
+      }
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "B",
+          "name": "Razor Trident",
+          "recommended": false,
+          "mechanism": "Forged crescent devil horns cradle a central lance spearhead in pure monochrome steel paired with IBM Plex technical audit typography.",
+          "expression_move": "Cold iron monochrome restraint replaces predictable red hellfire tropes with surgical tabular rigor.",
+          "differs_by": "Stands apart from red devil mascots through forged monochrome graphite and clean arc geometry."
+        },
+        "axes": {
+          "warm_cool": 0,
+          "classic_contemporary": -1,
+          "playful_serious": 0,
+          "friend_authority": 0
+        },
+        "type": {
+          "pairing_mode": "data-face",
+          "display": {
+            "family": "IBM Plex Sans",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [600, 700],
+            "location": {"wght": 700, "wdth": 100}
+          },
+          "text": {
+            "family": "IBM Plex Mono",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [400, 500],
+            "location": {}
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "Two chunky curved devil-horn tines flanking a sharp central trident spear shaft.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "Yama",
+            "case": "as-is",
+            "tracking": -15
+          },
+          "colors": {
+            "tine-left": "primary",
+            "tine-right": "primary",
+            "lance-core": "accent"
+          },
+          "tags": ["abstract-geometric"],
+          "defect": null,
+          "lockup": {"symbol_scale": 1.35}
+        },
+        "palette_build": {
+          "strategy": "mono",
+          "light_bg": "#F6F7F8",
+          "dark_bg": "#111315",
+          "neutral_chroma": 0.004
+        },
+        "card": {"ground": "light"},
+        "defaults_used": [],
+        "rationale": [
+          {"claim": "IBM Plex Sans + IBM Plex Mono frames devil's-advocate checks like deterministic system audits with tnum.", "evidence": "measured"},
+          {"claim": "Beveled crescent tips stay intact at 16 px where needle curves collapse.", "evidence": "practice"}
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Razor Trident",
+        "direction": "Cold forged graphite and steel-grey blade on neutral technical chalk.",
+        "brand": [
+          {"id": "brand-1", "hex": "#15171A"},
+          {"id": "brand-2", "hex": "#636D7D"}
+        ]
+      },
+      "symbol_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path id=\"lance-core\" data-color=\"accent\" d=\"M50 10 L64 27 H56 V90 H44 V27 H36 Z\"/><path id=\"tine-left\" data-color=\"primary\" d=\"M11 13 H18 A32 32 0 0 0 37 57 V73 A45 45 0 0 1 11 13 Z\"/><path id=\"tine-right\" data-color=\"primary\" d=\"M89 13 H82 A32 32 0 0 1 63 57 V73 A45 45 0 0 0 89 13 Z\"/></svg>",
+      "symbol_small_svg": null,
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "C",
+          "name": "Abyss Gaze",
+          "recommended": false,
+          "mechanism": "Unforgiving Oni visor scrutiny carved with negative-space eyes, detached brimstone horns, and sturdy architectural slab authority.",
+          "expression_move": "Stark carved mask gaze crowned by severed chartreuse-moss horns paired with 0.3%-rarity slab typography.",
+          "differs_by": "Swaps soft red-orb demon tropes for a sharp angular obsidian-and-brimstone mask paired with literary slab force."
+        },
+        "axes": {
+          "warm_cool": -2,
+          "classic_contemporary": -2,
+          "playful_serious": 2,
+          "friend_authority": 2
+        },
+        "type": {
+          "pairing_mode": "contrast",
+          "display": {
+            "family": "Zilla Slab",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [600, 700],
+            "location": {}
+          },
+          "text": {
+            "family": "Instrument Sans",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [400, 500],
+            "location": {"wght": 400, "wdth": 100}
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "An angular obsidian devil visor with negative-space slanted eyes and detached brimstone horns.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "Yama",
+            "case": "as-is",
+            "tracking": -10
+          },
+          "colors": {
+            "oni-mask": "primary",
+            "horn-left": "accent",
+            "horn-right": "accent"
+          },
+          "tags": ["negative-space"],
+          "defect": null,
+          "lockup": {"symbol_scale": 1.35}
+        },
+        "palette_build": {
+          "strategy": "mono",
+          "light_bg": "#F5F6F4",
+          "dark_bg": "#10120F",
+          "neutral_chroma": 0.005
+        },
+        "card": {"ground": "light"},
+        "defaults_used": [
+          {
+            "id": "logo-negative-space",
+            "why": "Using evenodd negative-space eye cutouts ensures the mask stays open and legible in 1-color black/white down to 16 px."
+          }
+        ],
+        "rationale": [
+          {"claim": "Zilla Slab claims sparse slab territory in dev-tools while Instrument Sans secures clean UI legibility.", "evidence": "measured"},
+          {"claim": "Brimstone moss (#4F8206) avoids both ForDoc/MalingWarna reds and Karsa/AssetDeck blues.", "evidence": "measured"}
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Abyss Gaze",
+        "direction": "Obsidian carbon visor crowned by brimstone chartreuse horns on cool neutral chalk.",
+        "brand": [
+          {"id": "brand-1", "hex": "#131512"},
+          {"id": "brand-2", "hex": "#4F8206"}
+        ]
+      },
+      "symbol_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path id=\"oni-mask\" data-color=\"primary\" fill-rule=\"evenodd\" d=\"M16 28 L50 45 L84 28 V62 L56 90 H44 L16 62 Z M24 44 L44 54 V65 L24 55 Z M76 44 L56 54 V65 L76 55 Z\"/><path id=\"horn-left\" data-color=\"accent\" d=\"M16 10 H25 L44 28 L38 31 L16 20 Z\"/><path id=\"horn-right\" data-color=\"accent\" d=\"M84 10 H75 L56 28 L62 31 L84 20 Z\"/></svg>",
+      "symbol_small_svg": null,
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    }
+  ]
+}

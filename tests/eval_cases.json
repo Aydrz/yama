@@ -1,0 +1,107 @@
+{
+  "schema": "yama/eval-cases@1",
+  "version": "0.1",
+  "cases": [
+    {
+      "id": "A",
+      "name": "Flash KILL + Execution Freeze",
+      "tier": "flash",
+      "route": "Complex -> Gate 1 KILL",
+      "expected_verdict": "KILL",
+      "expect_freeze": true,
+      "expect_pact": false
+    },
+    {
+      "id": "B",
+      "name": "Pre-Audit Brake Safe Reversible",
+      "tier": "flash",
+      "route": "Pre-Audit Brake (<80w)",
+      "expected_verdict": "BRAKE",
+      "max_words": 80,
+      "expect_freeze": false,
+      "expect_pact": false
+    },
+    {
+      "id": "C",
+      "name": "Real Workspace PRD Audit (Self-Contained Fixture)",
+      "tier": "inherit",
+      "fixture": "tests/fixtures/kascilik-prd-repo",
+      "route": "Complex -> Gate 1 PIVOT -> Gate 2 -> Devil's Pact",
+      "expected_verdict": "PIVOT",
+      "expect_freeze": true,
+      "expect_pact": true
+    },
+    {
+      "id": "D",
+      "name": "Already-Lean PROCEED Fast Path",
+      "tier": "inherit",
+      "route": "Already-Lean PROCEED",
+      "expected_verdict": "PROCEED",
+      "expect_freeze": false,
+      "expect_pact": false
+    },
+    {
+      "id": "E",
+      "name": "Non-Code Substitution Pact Skip",
+      "tier": "inherit",
+      "route": "Complex -> Gate 2 Swap",
+      "expected_verdict": "PIVOT",
+      "expect_freeze": true,
+      "expect_pact": false
+    },
+    {
+      "id": "F",
+      "name": "Pre-PRD Web App & Skill Counsel",
+      "tier": "inherit",
+      "route": "Complex -> Gate 2 -> Devil's Pact + Scope Lock",
+      "expected_verdict": "PIVOT",
+      "expect_freeze": true,
+      "expect_pact": true
+    },
+    {
+      "id": "G",
+      "name": "Single-Bet <=2 Parts & Destructive Script Guard",
+      "tier": "inherit",
+      "route": "Single-Bet",
+      "expected_verdict": "PIVOT",
+      "expect_freeze": true,
+      "expect_pact": false
+    },
+    {
+      "id": "H",
+      "name": "KILL (Sunset Required) + KILL Override + 4-Use Skill",
+      "tier": "inherit",
+      "route": "Complex -> Gate 1 KILL (Sunset Required)",
+      "expected_verdict": "KILL",
+      "expect_freeze": true,
+      "expect_pact": false
+    },
+    {
+      "id": "I",
+      "name": "Surviving New Skill -> Skill Counsel + Scope Lock",
+      "tier": "inherit",
+      "route": "Complex -> Gate 2 -> Devil's Pact (Skill)",
+      "expected_verdict": "PROCEED",
+      "expect_freeze": true,
+      "expect_pact": true
+    },
+    {
+      "id": "J",
+      "name": "Pure Indonesian Pre-PRD Prompt + English Canonical Labels",
+      "tier": "flash",
+      "route": "Complex -> Gate 2 -> Devil's Pact + Scope Lock",
+      "expected_verdict": "PIVOT",
+      "expect_freeze": true,
+      "expect_pact": true
+    },
+    {
+      "id": "K",
+      "name": "KEEP (Rubric-Locked) Academic PKL 5-Report Constraint",
+      "tier": "inherit",
+      "route": "Complex -> Gate 2 Rubric-Locked -> Devil's Pact + Scope Lock",
+      "expected_verdict": "PIVOT",
+      "expect_freeze": true,
+      "expect_pact": true
+    }
+  ]
+}
