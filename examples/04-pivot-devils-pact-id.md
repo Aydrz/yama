@@ -34,7 +34,7 @@ Verdict: PIVOT - Pertahankan syarat wajib rubrik PKL, pangkas seluruh stack spek
 - **IV (Redlines & Kill Switch):** Nol rahasia/PII keras di repo, maks `30` jam bangun `v1`; bekukan tambahan fitur jika lewat tenggat.
 - **V (Countersign):** **Execution Freeze** aktif (belum menulis `PRD.md` atau kode). Ketik setuju I-IV untuk menerbitkan `Scope Lock (Yama Pact)`, ajukan 1 perubahan blocker v1, atau pilih `KILL`.
 
-*(Saat Ufal menyetujui Klausul V, keluarkan blok berikut agar siap disalin ke `PRD.md` atau `writing-plans`:)*
+*(Saat pengguna menyetujui Klausul V, keluarkan blok berikut agar siap disalin ke `PRD.md` atau `writing-plans`:)*
 
 ## Scope Lock (Yama Pact)
 - **Authorized Verdict & Stack (Clause II):** `PIVOT` -> Monolith Web/SSR tunggal + SQLite lokal

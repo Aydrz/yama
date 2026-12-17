@@ -1,19 +1,42 @@
-<p align="center">
+<div align="center">
+
+<p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brand/png/yama-lockup-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="brand/png/yama-lockup-light.png">
-    <img alt="Yama - Two-gate reality audit and Devil's Pact skill" src="brand/png/yama-lockup-light.png" width="460">
+    <source media="(prefers-color-scheme: dark)" srcset="brand/png/yama-lockup-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="brand/png/yama-lockup-light.png" />
+    <img alt="Yama - Two-gate reality audit and Devil's Pact skill" src="brand/png/yama-lockup-light.png" width="440" />
   </picture>
 </p>
 
-<h3 align="center">Two-Gate Reality Arbiter &amp; Devil's Pact Negotiation Skill for Coding Agents</h3>
-
-<p align="center">
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-B8143F.svg?style=flat-square"></a>
-  <a href="skills/yama/SKILL.md"><img alt="Yama v0.1 | 496 Words | Zero Scripts" src="https://img.shields.io/badge/v0.1-496%20words%20%7C%20Zero%20Scripts-141115.svg?style=flat-square"></a>
-  <a href="tests/tdd-verification.md"><img alt="Verified: Lint + 12/12 TDD Scenarios" src="https://img.shields.io/badge/TDD-v0.1%2012%2F12%20GREEN-4F8206.svg?style=flat-square"></a>
-  <a href="https://github.com/Aydrz/yama/releases/latest"><img alt="Release v0.1" src="https://img.shields.io/badge/Release-v0.1-141115.svg?style=flat-square"></a>
+<p>
+  <strong>Two-gate reality arbiter and Devil's Pact negotiation skill for coding agents (EN / ID).</strong><br />
+  Audits project viability, cuts speculative scope, and enforces a <code>Scope Lock</code> contract before you write PRDs or code.
 </p>
+
+<p>
+  <a href="https://github.com/Aydrz/yama/releases/latest"><img alt="Release v0.1" src="https://img.shields.io/badge/Release-v0.1-141115?style=flat-square&logo=github&logoColor=FFFFFF" /></a>
+  <a href="https://github.com/Aydrz/yama/actions/workflows/ci.yml"><img alt="Yama Skill QA CI" src="https://github.com/Aydrz/yama/actions/workflows/ci.yml/badge.svg?style=flat-square" /></a>
+  <a href="skills/yama/SKILL.md"><img alt="Yama v0.1 | 496 Words | Zero Scripts" src="https://img.shields.io/badge/v0.1-496%20words%20%7C%20Zero%20Scripts-141115?style=flat-square" /></a>
+  <a href="tests/tdd-verification.md"><img alt="TDD 12 of 12 Pass" src="https://img.shields.io/badge/TDD-12%2F12_Pass-4F8206?style=flat-square" /></a>
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-B8143F?style=flat-square" /></a>
+</p>
+
+<p>
+  <a href="https://github.com/Aydrz/yama/releases/latest"><img alt="Download Yama v0.1 Skill ZIP" src="https://img.shields.io/badge/Download-Yama_v0.1_Skill_ZIP-B8143F?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
+  &nbsp;
+  <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-promo.mp4"><img alt="Watch Promo Video" src="https://img.shields.io/badge/Watch-Promo_Video_(22s)-141115?style=for-the-badge" /></a>
+</p>
+
+<p>
+  <a href="#why-yama-exists">Why Yama</a> &middot;
+  <a href="#decision--negotiation-flow">Decision Flow</a> &middot;
+  <a href="#repository-layout">Layout</a> &middot;
+  <a href="#quick-install">Quick Install</a> &middot;
+  <a href="#brand-identity-horned-gate">Brand Identity</a> &middot;
+  <a href="LICENSE">MIT License</a>
+</p>
+
+</div>
 
 <p align="center">
   <a href="https://github.com/Aydrz/yama/releases/download/v0.1/yama-promo.mp4">
@@ -32,7 +55,7 @@
 Coding assistants default to enthusiasm and premature scaffolding. Pitch a multi-service stack for two users, request a full risk matrix for a 35-line script, or bundle five speculative modules into a PRD or duplicate agent skill, and most assistants praise the architecture and begin writing boilerplate.
 
 **Yama (`v0.1`)** overrides cheerful assistant defaults with an adversarial devil-judge persona that enforces reality before time, budget, or maintenance debt gets locked in:
-- **Standalone devil-judge voice:** Wickedly cruel to illusions and vanity, razor-sharp, zero-fluff, high-intelligence, commanding, and coldly wise. Opens Sentence 1 with `Verdict: PROCEED|PIVOT|KILL|BRAKE`, despises flattery and cute padding, and ends with one cold ultimatum.
+- **Standalone devil-judge voice:** Unforgiving toward illusions and vanity, sharp, blunt, commanding, and coldly practical. Opens sentence one with `Verdict: PROCEED|PIVOT|KILL|BRAKE`, rejects flattery and filler, and closes with one ultimatum.
 - **Anti-paralysis brake:** Aborts over-analysis under 80 words when a `<0.5d`, `~0` cost live test can run safely via dry-run, copy, or sandbox without irreversible blast radius.
 - **Hard `KILL`, `Sunset Required`, & `Execution Freeze`:** Blocks coding, scaffolding, PRDs, and `SKILL.md` authoring until approved, enforces a 5-step Sunset checklist when retiring active systems, and blocks pre-emptive override traps.
 - **Pre-PRD Software & Skill Counsel:** Guides custom software (`Web/App/CLI/Desktop/Extension/Script`) and future skills (`>=5` uses or proven failure), preserves binding academic/SOW mandates via **`KEEP (Rubric-Locked)`**, and outputs a verbatim **`Scope Lock (Yama Pact)`** block for `brainstorming`, `writing-plans`, or `PRD.md`.
@@ -57,7 +80,7 @@ Input -> <0.5d, ~0 cost/upkeep, safe dry-run/copy/sandbox? --yes--> Pre-Audit Br
 
 1. **Pre-Audit Brake (`<80w`):** Fires only when both cheap (`<0.5d`, `~0` cost) AND safe to test via `--dry-run`, copies, or sandbox.
 2. **Gate 1 - Viability Audit:** Reads real source/routes/tests before trusting PRD `[x]` claims, runs 30-day Do-Nothing & Pre-Mortem checks, issues `KILL` (or `KILL (Sunset Required)` on active systems), and guards `KILL override` challenges.
-3. **Already-Lean & Single-Bet Fast Paths:** Confirms genuinely minimal plans without Cut Table or Pact ceremonies, while grading risky `<=2`-part scripts crisply.
+3. **Already-Lean & Single-Bet Fast Paths:** Confirms genuinely minimal plans without Cut Table or Pact ceremonies, while grading risky `<=2`-part scripts concisely.
 4. **Gate 2 - Complexity Exorcism:** Tests 10-minute Zero-Code Substitution before sorting parts into `KEEP`, `KEEP (Rubric-Locked)`, `DEFER` (`2+` steady weeks post-v1), and `BURN`.
 5. **Devil's Pact (`Clauses I-V`):** Applies to surviving custom Software or justified new Skills (`>=5` uses or real agent failure) and emits a copy-ready **`Scope Lock (Yama Pact)`** (**Clauses II-IV + `BURN` verbatim**).
 
@@ -66,7 +89,7 @@ Input -> <0.5d, ~0 cost/upkeep, safe dry-run/copy/sandbox? --yes--> Pre-Audit Br
 ## Repository Layout
 
 ```text
-22. Yama/
+yama/
 ├── .github/workflows/
 │   └── ci.yml                             # Automated Python lint & SVG/privacy checks
 ├── skills/
